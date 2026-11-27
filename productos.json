@@ -5,6 +5,12 @@
       "nombre": "MOMÖ REV",
       "plugin": "MOMO REV",
       "manifiesto": "https://raw.githubusercontent.com/brayanrojast/momo-descargas/main/rev/latest.json"
+    },
+    {
+      "id": "rise",
+      "nombre": "MOMÖ RISE",
+      "plugin": "MOMO RISE",
+      "manifiesto": "https://raw.githubusercontent.com/brayanrojast/momo-descargas/main/rise/latest.json"
     }
   ]
 }

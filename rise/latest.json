@@ -1,17 +1,17 @@
 {
   "nombre": "MOMÖ RISE",
-  "version": "0.1.0",
-  "notas": "Primera versión: delay + reverb atmosféricos para buildups, con BUILD gigante (filtro de graves hasta 500 Hz) y HOLD.",
+  "version": "0.1.1",
+  "notas": "El instalador trae MOMÖ Hub 1.0.0 (se actualiza solo) y nunca baja de versión un Hub más nuevo.",
   "fecha": "2026-11-27",
   "mac": {
-    "url": "https://github.com/brayanrojast/momo-descargas/releases/download/rise-v0.1.0/MOMO-RISE-0.1.0-mac.zip",
-    "sha256": "575fc6ddd87d04cc8272e59831fc00f9cd89d17e09115e880bf38fd10d825172",
-    "tamano": 47227925
+    "url": "https://github.com/brayanrojast/momo-descargas/releases/download/rise-v0.1.1/MOMO-RISE-0.1.1-mac.zip",
+    "sha256": "57c772b4ca5d140e216b0b00a6d71b9a6ff4bcc6ac0c50219ac5bba77151e692",
+    "tamano": 47238967
   },
   "windows": {
-    "url": "https://github.com/brayanrojast/momo-descargas/releases/download/rise-v0.1.0/MOMO-RISE-0.1.0-windows.zip",
-    "sha256": "9fb6b24f560a6788d0717bca76b5ae50e16dc10bbf78a33c664e2e01b858a10c",
+    "url": "https://github.com/brayanrojast/momo-descargas/releases/download/rise-v0.1.1/MOMO-RISE-0.1.1-windows.zip",
+    "sha256": "051076d9ae9bf8ede00c68cc9f442550757427951d500e56db62f58079818aa8",
     "tamano": 10619346
   },
-  "mac_dmg": "https://github.com/brayanrojast/momo-descargas/releases/download/rise-v0.1.0/MOMO-RISE-0.1.0.dmg"
+  "mac_dmg": "https://github.com/brayanrojast/momo-descargas/releases/download/rise-v0.1.1/MOMO-RISE-0.1.1.dmg"
 }

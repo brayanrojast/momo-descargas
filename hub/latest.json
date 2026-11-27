@@ -1,9 +1,9 @@
 {
   "nombre": "MOMÖ Hub",
-  "version": "0.2.1",
+  "version": "1.0.0",
   "mac": {
-    "url": "https://github.com/brayanrojast/momo-descargas/releases/download/rev-v0.2.1/MOMO-Hub-0.2.1-mac.zip",
-    "sha256": "a2db5aadc17961fa4df1e6ba99fa87b0ea20ca1153a3f7ff9386d41ae26f61f0",
-    "tamano": 7288843
+    "url": "https://github.com/brayanrojast/momo-descargas/releases/download/rev-v0.2.2/MOMO-Hub-1.0.0-mac.zip",
+    "sha256": "c0499d4232177eeb72c7ebc91ce31bc93a7573870a5b50e608897efe53c2c350",
+    "tamano": 7299994
   }
 }

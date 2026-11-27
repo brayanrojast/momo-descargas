@@ -1,0 +1,10 @@
+{
+  "productos": [
+    {
+      "id": "rev",
+      "nombre": "MOMÖ REV",
+      "plugin": "MOMO REV",
+      "manifiesto": "https://raw.githubusercontent.com/brayanrojast/momo-descargas/main/rev/latest.json"
+    }
+  ]
+}

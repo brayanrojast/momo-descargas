@@ -1,0 +1,17 @@
+{
+  "nombre": "MOMÖ REV",
+  "version": "0.2.1",
+  "notas": "MOMÖ Hub ahora muestra todos los plugins MOMÖ (REV y RISE) y los instala o actualiza con un botón.",
+  "fecha": "2026-11-27",
+  "mac": {
+    "url": "https://github.com/brayanrojast/momo-descargas/releases/download/rev-v0.2.1/MOMO-REV-0.2.1-mac.zip",
+    "sha256": "f1dbc0772f5f36646a46bc636f5b18a821e42f3c91ac9ace91b7dc201c54aa6c",
+    "tamano": 45794351
+  },
+  "windows": {
+    "url": "https://github.com/brayanrojast/momo-descargas/releases/download/rev-v0.2.1/MOMO-REV-0.2.1-windows.zip",
+    "sha256": "c4a3a89b922f7e17bc9ff8eb9a7e62f4dd043bdf30d05f1318c83c906e532890",
+    "tamano": 13361989
+  },
+  "mac_dmg": "https://github.com/brayanrojast/momo-descargas/releases/download/rev-v0.2.1/MOMO-REV-0.2.1.dmg"
+}

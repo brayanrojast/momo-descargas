@@ -1,0 +1,10 @@
+{
+  "rev": {
+    "nombre": "MOMÖ REV",
+    "version": "0.2.0",
+    "notas": "AIR ahora suena por su cuenta (TONE ya no lo apaga), limitador de seguridad para que la suma no recorte, 10 presets de fábrica y MOMÖ Hub para actualizar con un botón.",
+    "mac": "https://github.com/brayanrojast/momo-descargas/releases/download/v0.2.0/MOMO-REV-0.2.0.pkg",
+    "mac_dmg": "https://github.com/brayanrojast/momo-descargas/releases/download/v0.2.0/MOMO-REV-0.2.0.dmg",
+    "windows": "https://github.com/brayanrojast/momo-descargas/releases/download/v0.2.0/MOMO-REV-0.2.0-windows.zip"
+  }
+}

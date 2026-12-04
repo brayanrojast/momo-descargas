@@ -1,17 +1,17 @@
 {
   "nombre": "MOMÖ REV",
-  "version": "0.2.2",
-  "notas": "MOMÖ Hub 1.0.0: se actualiza solo y muestra cada plugin MOMÖ nuevo sin reinstalar nada.",
-  "fecha": "2026-11-27",
+  "version": "0.3.0",
+  "notas": "Sonido nuevo: reverb más densa, ancha y realista (16 líneas, primeras reflexiones, cola que respira). Nuevos: chorus, ancho que se abre (bloom), ducking, pre-delay sincronizable, cortes de graves y agudos, trémolo con 4 formas y autopan, pedal WASH, modo ECO para computadoras más lentas, 12 presets nuevos, presets propios y comparación A/B.",
+  "fecha": "2026-12-04",
   "mac": {
-    "url": "https://github.com/brayanrojast/momo-descargas/releases/download/rev-v0.2.2/MOMO-REV-0.2.2-mac.zip",
-    "sha256": "bf4a5e274820ae02980b41e7d5969a76b102edbb05ca9d6fe892a1d1ecea209f",
-    "tamano": 45807636
+    "url": "https://github.com/brayanrojast/momo-descargas/releases/download/rev-v0.3.0/MOMO-REV-0.3.0-mac.zip",
+    "sha256": "7f46f227248c8029422094f330ab6acde557a0c72cc15bac0210b808c0eb57be",
+    "tamano": 45998424
   },
   "windows": {
-    "url": "https://github.com/brayanrojast/momo-descargas/releases/download/rev-v0.2.2/MOMO-REV-0.2.2-windows.zip",
-    "sha256": "04b2064a27c530e5c673a12749c7cba5bab4ce37025d4f6095cd73ad4d8b6827",
-    "tamano": 13361866
+    "url": "https://github.com/brayanrojast/momo-descargas/releases/download/rev-v0.3.0/MOMO-REV-0.3.0-windows.zip",
+    "sha256": "329292da167fd3d2a5397ca4a23ec93990328672fd9e8c540f7793647203dc07",
+    "tamano": 13394646
   },
-  "mac_dmg": "https://github.com/brayanrojast/momo-descargas/releases/download/rev-v0.2.2/MOMO-REV-0.2.2.dmg"
+  "mac_dmg": "https://github.com/brayanrojast/momo-descargas/releases/download/rev-v0.3.0/MOMO-REV-0.3.0.dmg"
 }
